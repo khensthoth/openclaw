@@ -1,0 +1,1 @@
+{"url":"https://generativelanguage.googleapis.com/v1beta/models/gemini-4-neon:generateContent","requestBody":{"contents":[{"role":"user","parts":[{"text":"Transcribe the audio."},{"inline_data":{"mime_type":"audio/ogg","data":"<15634 audio bytes>"}}]}],"generationConfig":{"thinkingConfig":{"thinkingLevel":"low"}}},"status":"stubbed (no network call)"}

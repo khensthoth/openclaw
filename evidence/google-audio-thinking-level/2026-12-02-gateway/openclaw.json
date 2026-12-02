@@ -1,0 +1,19 @@
+{
+  "gateway": { "mode": "local", "bind": "loopback", "port": 18799 },
+  "agents": {
+    "defaults": { "model": { "primary": "google/gemini-4-neon" } }
+  },
+  "tools": {
+    "media": {
+      "audio": { "enabled": true },
+      "models": [
+        {
+          "provider": "google",
+          "model": "gemini-4-neon",
+          "capabilities": ["audio"],
+          "providerOptions": { "google": { "thinkingLevel": "low" } }
+        }
+      ]
+    }
+  }
+}
